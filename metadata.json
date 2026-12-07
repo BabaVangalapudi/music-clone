@@ -1,0 +1,6 @@
+{
+  "name": "Cadence",
+  "description": "High-fidelity music streaming interface powered by JioSaavn with dark mode, personalized playlists, and offline playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
